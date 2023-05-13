@@ -20,23 +20,23 @@ E. After correction of quatenions, go to the beginning of the clcle. The leap-fr
 
 Each step of molecular dynamics is tranlation (1), rotation (2-4), and adding to the fields (5-8).
 
-    Read quaternions e0-e3 from the file by 'read(30) e0,e1,e2,e3'
+0. Read quaternions e0-e3 from the file by 'read(30) e0,e1,e2,e3'
 
-    Sum up five sites and advance, 'd{\bf V}{i}/dt=\sum{k=1,5} {\bf F}{i,k}/m{i}, d{\bf R}{i}/dt={\bf V}{i}' for each of the translation motion.
+1. Sum up five sites and advance, 'd{\bf V}{i}/dt=\sum{k=1,5} {\bf F}{i,k}/m{i}, d{\bf R}{i}/dt={\bf V}{i}' for each of the translation motion.
 
-    For the rotation motion 'd{\bf L}{i}/dt=\sum{k} (y_{i,k}F_{i,k}^z-z_{i,k}F_{i,k}^y, z_{i,k}F_{i,k}^x-x_{i,k}F_{i,k}^z,x_{i,k}F_{i,k}^y-y_{i,k}F_{i,k}^x)' The summations are made over the five sites of k=1,5.
+2. For the rotation motion 'd{\bf L}{i}/dt=\sum{k} (y_{i,k}F_{i,k}^z-z_{i,k}F_{i,k}^y, z_{i,k}F_{i,k}^x-x_{i,k}F_{i,k}^z,x_{i,k}F_{i,k}^y-y_{i,k}F_{i,k}^x)' The summations are made over the five sites of k=1,5.
 
-    'omega_{i,alpha}=(A_{alpha,1)L_{x}+A_{alpha,2)L_{y}+A_{alpha,3)L_{z})/Im_{i,alpha}', the angular frequency for speceis A_{alpha,beta} and inertia moments Im_{i,alpha} for the directions alpha=x,y,z.
+3. 'omega_{i,alpha}=(A_{alpha,1)L_{x}+A_{alpha,2)L_{y}+A_{alpha,3)L_{z})/Im_{i,alpha}', the angular frequency for speceis A_{alpha,beta} and inertia moments Im_{i,alpha} for the directions alpha=x,y,z.
 
-    'd{\bf q}{i}/dt =(1/2)Q(e0,e1,e2,e3)(omega{i,x),omega_{i,y),omega_{i,z),0), d{\bf q}_{i}/dt of Q and omega's has four components found in Goldstein's book.
+4. 'd{\bf q}{i}/dt =(1/2)Q(e0,e1,e2,e3)(omega{i,x),omega_{i,y),omega_{i,z),0), d{\bf q}_{i}/dt of Q and omega's has four components found in Goldstein's book.
 
-    Get a new rotation matrix A_{ij}(e0,e1,e2,e3) in p.205 of Goldstein's book.
+5. Get a new rotation matrix A_{ij}(e0,e1,e2,e3) in p.205 of Goldstein's book.
 
-    x_{i}= X_{i} +(A_{11}x_{i}+A_{21}y_{i}+A_{31}z_{i}, y_{i}= Y_{i} +(A_{11}x_{i}+A_{21}y_{i}+A_{31}z_{i}, z_{i}= Z_{i} +(A_{11}x_{i}+A_{21}y_{i}+A_{31}z_{i}, at the three sites {\bf r}{i,k} and the position {\bf R}{i}. The dummy sites are determined by algebraic vector operation.
+6. x_{i}= X_{i} +(A_{11}x_{i}+A_{21}y_{i}+A_{31}z_{i}, y_{i}= Y_{i} +(A_{11}x_{i}+A_{21}y_{i}+A_{31}z_{i}, z_{i}= Z_{i} +(A_{11}x_{i}+A_{21}y_{i}+A_{31}z_{i}, at the three sites {\bf r}{i,k} and the position {\bf R}{i}. The dummy sites are determined by algebraic vector operation.
 
-    Forces by Coulombic and Lennard-Jonnes potentials are calculated using five sites.
+7. Forces by Coulombic and Lennard-Jonnes potentials are calculated using five sites.
 
-    Correction and normalization by quaternions are made at every 10-step interval. Then, go to the next time step as (1).
+8. Correction and normalization by quaternions are made at every 10-step interval. Then, go to the next time step as (1).
 
 Note that the choice of a time step is important. For TIP5P case, it may be dt=0.025, else the code is inaccurate or goes overflow.
 
