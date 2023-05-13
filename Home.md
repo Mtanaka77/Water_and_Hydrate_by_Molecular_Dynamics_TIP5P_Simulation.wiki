@@ -3,7 +3,8 @@
 Procedures of water molecules dynamics simulation are shown for the 5-points molecules. This approach is done with five-water molecules with two hydrogens and two L1, L2 hydrogens of dummy sites. The fifth site of an oxygen site is used with Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
 
 The ice state of freezing due to microwaves, our theory discovery in J.Chem.Phys. 2007 (Ref. 2), remains the same, due to the structure of six-membered ice !
-Procedure of water molecules by 5-points Method
+
+### Procedure of water molecules by 5-points Method
 
 A. Five sites are oxygen (O), hydrogen 1 and 2 (H), and hydrogen virtual L sites (L). Their charges are 0, 0.241e, 0.241e, -0.241e and -0.241e, respectively. The L1 and L2 are called the dummy sites which have null masses.
 
