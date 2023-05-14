@@ -48,6 +48,25 @@ Other parameters are: r(OH)=0.9572 Ang, Delta(HOH)=104.52 Ang. r(OM)=0.15 Ang is
 
 The A_{ij} and e0,e1,e2,e3(i) equations are written in PDF.
 
+### To Start a Run ###
+
+To start a simulation of water cluster with the TIP5P code, the adjascent 4x4 hydrogen pairs are summed
+electrostatically, and oxygen pairs are coupled by TIP5P Lennard-Jones potentials.
+
+    To get an initial state, we make the size of at least a 6x6x6 water cluster for numerical stability. Short-range and long-range Coulombic forces are best separated for interactions, anf the short-range forces are made to be spatially dumped.
+
+    Around a given temperature, a dryrun is executed at least for 5 periods that is 10^(-9) seconds. The long dryrun is very important !!
+
+    Then, we apply the electric field E_x= E_0sin(omegatime) in the x-direction to excite the electric dipole interactions of water. For the moment, we give the electric field 10 GHz where the electric field E_0 and electric dipole p_0 are of the order of 5x10^(-3) eV.
+
+### To Obtain the Initial Equilibrium for 298 K ###
+
+We will use salt ions of Na(+) and Cl(-) initially as the dryrun to give random noises. The 6x6x6 water clusters have 64 Na(+) and 64 Cl(-) ions, and a run time is t=1700. We can see random water clusters. Afterwards, the salt ions are gradually removed, and the dryrun is continued for 5 periods.
+
+The dryrun is shown with color pictures in PDF, "Water_TIP5P_Simulation.pdf".
+
+
+
 ### References
 
 1. Classical Mechanics, H. Goldstein, C. Poolee, J. Safko, 3rd Edition, Pearson Education Inc., England, 2003; 古典力学，吉岡書店，2006. image
