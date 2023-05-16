@@ -23,19 +23,19 @@ E. After correction of quatenions, go to the beginning of the cycle. The leap-fr
 Each step of molecular dynamics simulation consists of translation (step 1), rotation (steps 2-4), 
 and adding to the fields (steps 5-8). The step 0 is made only initially. 
 
-0. Read the positions (x,y,z){i=1,N}, and quaternions (e,e1,e2,e3){j=1,N/3} from the file by 'read(30) e0,e1,e2,e3'.
+0. Read the positions (x,y,z){i=1,N}, and quaternions (e0,e1,e2,e3){j=1,N/5} from the file by 'read(30) e0,e1,e2,e3'.
 
-1. Summation of five sites of water and make advancement in time, 'd{\bf V}{i}/dt=\sum{k=1,5} {\bf F}{i,k}/m{i}, d{\bf R}{i}/dt={\bf V}{i}' for each of the translation motion.
+1. Summation of five sites of water and make advance in time, 'd{\bf V}{j}/dt=\sum{k=1,5} {\bf F}{k}/m{j}, d{\bf R}{j}/dt={\bf V}{j}' for each of the translation motion.
 
-2. For the rotation motion 'd{\bf L}{i}/dt=\sum{k} (y_{i,k}F_{i,k}^z-z_{i,k}F_{i,k}^y, z_{i,k}F_{i,k}^x-x_{i,k}F_{i,k}^z,x_{i,k}F_{i,k}^y-y_{i,k}F_{i,k}^x)' where F_x, F_y, F_z stand for the x,y,z direction of forces. The summation over each molecule is made over the five sites, k=1,5.
+2. For the rotation motion 'd{\bf L}{j}/dt=\sum{k} (yr_{i}F_{i}^z-zr_{i}F_{i}^y, zr_{i}F_{i}^x-xr_{i}F_{i}^z, xr_{i}F_{i}^y-yr_{i}F_{i}^x)' where xr_{i}=x_{i}-XC, yr_{i}=y_{i}-YC, zr_{i}=z_{i}-ZC, (XC,YC,ZC) are the gravity center, and F_x, F_y, F_z stand for the x,y,z direction of forces. The summation over each molecule is made over the five sites.
 
-3.'omega_{j}=(A_{alpha,1)L_{x}+A_{alpha,2)L_{y}+A_{alpha,3)L_{z})/Im_{j,alpha}', for A_{alpha,1}, A_{alpha,2}, A_{alpha,3} and inertia moments Im_{j,alpha} and the directions alpha=x,y,z.
+3. 'omega_{j}=(A_{alpha,1)L_{x}+A_{alpha,2)L_{y}+A_{alpha,3)L_{z})/Im_{j,alpha}', for A_{alpha,1}, A_{alpha,2}, A_{alpha,3} and inertia moments Im_{j,alpha} and the directions alpha=x,y,z.
 
 4. 'd{\bf q}{j}/dt =(1/2)Q(e0,e1,e2,e3)(omega{j,x),omega_{j,y),omega_{j,z),0), d{\bf q}_{j}/dt of Q and omega's have four components found in Goldstein's book.
 
 5. Get a new rotation matrix A_{alpha,beta}(e0,e1,e2,e3) in p.205 of Goldstein's book.
 
-6. x_{i}= X_{i} +(A_{11}x_{i}+A_{21}y_{i}+A_{31}z_{i}, y_{i}= Y_{i} +(A_{12}x_{i}+A_{22}y_{i}+A_{32}z_{i}, z_{i}= Z_{i} +(A_{13}x_{i}+A_{23}y_{i}+A_{33}z_{i}, at the three components {\bf r}{i} and the position {\bf R}{i}. The dummy sites are determined by algebraic vector operation.
+6. x_{i}= X_{j} +(A_{11}xr_{i}+A_{21}yr_{i}+A_{31}zr_{i}, y_{i}= Y_{j} +(A_{12}xr_{i}+A_{22}yr_{i}+A_{32}zr_{i}, z_{i}= Z_{j} +(A_{13}xr_{i}+A_{23}yr_{i}+A_{33}zr_{i}, where the three components are (xr,yr,zr){i}=(A{11}(x_{i}-XC)+A_{12}(y_{i}-YC)+A_{13}(z_{i}-ZC), A_{21}(x_{i}-XC)+A_{22}(y_{i}-YC)+A_{23}(z_{i}-ZC), A_{31}(x_{i}-XC)+A_{32}(y_{i}-YC)+A_{33}*(z_{i}-ZC)), and the position {\bf R}_{j}. The dummy sites are determined by algebraic vector operation.
 
 7. Forces by Coulombic interactions and Lennard-Jones potentials are calculated using five sites.
 This is the most time consuming part of the TIP5P code.
