@@ -35,7 +35,7 @@ and adding to the fields (steps 5-8). The step 0 is made only initially.
 
 5. Get a new rotation matrix A_{alpha,beta}(e0,e1,e2,e3) in p.205 of Goldstein's book.
 
-6. x_{i}= X_{j} +(A_{11}xr_{i}+A_{21}yr_{i}+A_{31}zr_{i}, y_{i}= Y_{j} +(A_{12}xr_{i}+A_{22}yr_{i}+A_{32}zr_{i}, z_{i}= Z_{j} +(A_{13}xr_{i}+A_{23}yr_{i}+A_{33}zr_{i}, where the three components are (xr,yr,zr){i}=(A{11}(x_{i}-XC)+A_{12}(y_{i}-YC)+A_{13}(z_{i}-ZC), A_{21}(x_{i}-XC)+A_{22}(y_{i}-YC)+A_{23}(z_{i}-ZC), A_{31}(x_{i}-XC)+A_{32}(y_{i}-YC)+A_{33}*(z_{i}-ZC)), and the position {\bf R}_{j}. The dummy sites are determined by algebraic vector operation.
+6. x_{i}= X_{j} +(A_{11}xr_{i}+A_{21}yr_{i}+A_{31}zr_{i}, y_{i}= Y_{j} +(A_{12}xr_{i}+A_{22}yr_{i}+A_{32}zr_{i}, z_{i}= Z_{j} +(A_{13}xr_{i}+A_{23}yr_{i}+A_{33}zr_{i}, where the three components are (xr,yr,zr){i}=(A{11}(x_{i}-XC)+A_{12}(y_{i}-YC)+A_{13}(z_{i}-ZC), A_{21}(x_{i}-XC)+A_{22}(y_{i}-YC)+A_{23}(z_{i}-ZC), A_{31}(x_{i}-XC)+A_{32}(y_{i}-YC)+A_{33}*(z_{i}-ZC))., and the position {\bf R}_{j}. The dummy sites are calculated by algebraic vector operation.
 
 7. Forces by Coulombic interactions and Lennard-Jones potentials are calculated using five sites.
 This is the most time consuming part of the TIP5P code.
