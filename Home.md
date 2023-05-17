@@ -10,7 +10,7 @@ The ice state of freezing due to microwaves, which is our theory discovery in J.
 
 A. Five sites are oxygen (O), hydrogen 1 and 2 (H), and hydrogen virtual L sites (L). Their charges are 0, 0.241e, 0.241e, -0.241e and -0.241e, respectively. The L1 and L2 are called the dummy sites which have null masses.
 
-B. Separate {\bf R}{j}, {\bf V}{j} and {\bf r}{i} for water with i=1-N, j=1-N/5 molecules, and {\bf s}{i}= (x_{i},y_{i},z_{i}) means for the five sites. The separation is done at the starting step only, once determined at t=0, they are constant in time.
+B. Separate {\bf R}{j}, {\bf V}{j} and {\bf r}{i} for water with i=1-N, j=1-N/5 molecules, and {\bf s}{i}= (x_{i},y_{i},z_{i}) means for the three sites. The separation is done at the starting step only, once determined at t=0, they are constant in time.
 
 C. The half time step is first executed for a predictor step, and the full time step is made for the three sites of k=1-3, and the L sites are also calculated by algebraic operation.
 
