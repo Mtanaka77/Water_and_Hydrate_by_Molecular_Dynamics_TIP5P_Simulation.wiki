@@ -27,7 +27,7 @@ and adding to the fields (steps 5-8). The step 0 is made only initially.
 
 1. Summation of five sites of water and make advance in time, 'd{\bf V}{j}/dt=\sum{k=1,5} {\bf F}{k}/m{j}, d{\bf R}{j}/dt={\bf V}{j}' for each of the translation motion.
 
-2. For the rotation motion 'd{\bf L}{j}/dt=\sum{k} (yr_{i}F_{i}^z-zr_{i}F_{i}^y, zr_{i}F_{i}^x-xr_{i}F_{i}^z, xr_{i}F_{i}^y-yr_{i}F_{i}^x)' where xr_{i}=x_{i}-XC, yr_{i}=y_{i}-YC, zr_{i}=z_{i}-ZC, (XC,YC,ZC) are the gravity center, and F_x, F_y, F_z stand for the x,y,z direction of forces. The summation over each molecule is made over the five sites.
+2. For the rotation motion 'd{\bf L}{j}/dt=\sum{k=1}^{5} (yr_{i}F_{i}^z-zr_{i}F_{i}^y, zr_{i}F_{i}^x-xr_{i}F_{i}^z, xr_{i}F_{i}^y-yr_{i}F_{i}^x)',  where xr_{i}=x_{i}-XC, yr_{i}=y_{i}-YC, zr_{i}=z_{i}-ZC, (XC,YC,ZC) are the gravity center of the molecule, and F_x, F_y, F_z stand for the x,y,z direction of forces. The summation over each molecule is made over the five sites.
 
 3. 'omega_{j}=(A_{alpha,1)L_{x}+A_{alpha,2)L_{y}+A_{alpha,3)L_{z})/Im_{j,alpha}', for A_{alpha,1}, A_{alpha,2}, A_{alpha,3} and inertia moments Im_{j,alpha} and the directions alpha=x,y,z.
 
