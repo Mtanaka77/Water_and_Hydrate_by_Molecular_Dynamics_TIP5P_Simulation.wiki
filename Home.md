@@ -88,6 +88,16 @@ The dryrun is shown with color pictures in PDF, "Water_TIP5P_Simulation.pdf".
 The code including salt ions could be slower than the pure water code even if the salt ions are not present
 (due to NEC's compiler ?).
 
+
+### Figures of Simulation by TIP5P Code ###
+
+Molecular dynamics simulation of water and ice are shown using the TIP5P code, and the current file is "Water_and_ice_by_TIP5P_code.pdf" in this repository.
+
+Figures in the color PDF file are water and ice states that include the energy of molecules, 3-dimensional scatter plots, pair distribtion functions of oxygen and hidrogen atoms, and cosine distribution functions in the x-direction.
+
+Generally speaking, water is heated by microwaves where its heating efficiency is highest at 0 Celsius. Below 273 K, however, ice is frozen and not heated by the electric field.
+
+
 ### References ### 
 
 1. Classical Mechanics, H. Goldstein, C. Poolee, J. Safko, 3rd Edition, Pearson Education Inc., England, 2003; 
