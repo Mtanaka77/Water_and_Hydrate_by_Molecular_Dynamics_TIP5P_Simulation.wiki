@@ -10,13 +10,13 @@ The ice state of freezing due to microwaves, which is our theory discovery in J.
 
 A. Five sites are oxygen (O), hydrogen 1 and 2 (H), and hydrogen virtual L sites (L). Their charges are 0, 0.241e, 0.241e, -0.241e and -0.241e, respectively. The L1 and L2 are called the dummy sites which have null masses.
 
-B. Separate {\bf R}{i}, {\bf V}{i} and {\bf r}{i,k} for water with i=1-N molecules, and {\bf s}{i,k}= (x_{i,k},y_{i,k},z_{i,k}) means for the five sites k=1-5. The separation is done at the starting step only, once determined at t=0, they are constant in time.
+B. Separate {\bf R}{j}, {\bf V}{j} and {\bf r}{i} for water with i=1-N, j=1-N/5 molecules, and {\bf s}{i}= (x_{i},y_{i},z_{i}) means for the five sites. The separation is done at the starting step only, once determined at t=0, they are constant in time.
 
-C. The half time step is first executed for a predictor step, and the full time step is made for advance of time.
+C. The half time step is first executed for a predictor step, and the full time step is made for the three sites of k=1-3, and the L sites are also calculated by algebraic operation.
 
-D. Before the end of one step, the forces are calculated at {\bf r}{i,k}= {\bf R}{i} +A^(-1){\bf s}_{k} with the three sites of k=1-3, and the L sites are also calculated by algebraic operation.
+D. Before the end of one step, the forces are calculated at {\bf r}{i}= {\bf R}{j} +A^(-1){\bf s}_{i} with the three sites, and the L sites are also calculated by algebraic operation.
 
-E. After correction of quatenions, go to the beginning of the cycle. The leap-frog method is used for the plasmas and waters.
+E. After correction of quaternions, go to the beginning of the cycle. The leap-frog method is used for the plasmas and waters.
 
 ### Each Step of Molecular Dynamics ###
 
