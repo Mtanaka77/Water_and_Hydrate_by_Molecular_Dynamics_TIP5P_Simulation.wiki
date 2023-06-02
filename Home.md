@@ -6,7 +6,8 @@ This approach is done with five-water molecules with two hydrogens and two L1, L
 The fifth site of an oxygen site is used with Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1). 
 
 The ice state of freezing due to microwaves, which is our theory discovery in J.Chem.Phys. 2007 (Ref. 2), 
-remains basically the same due to the structure of six-membered ice ! (Refer to this README.md)  
+remains basically the same due to the structure of six-membered ice ! 
+Methane hydrate simulations are to be executed by the TIP5P code, like with the SPC/E code (Ref. 3).
 
 ### Procedure of Water Molecules by 5-Points Method ###
 
