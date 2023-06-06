@@ -78,15 +78,7 @@ the electric field E_0 and electric dipole p_0 are of the order of 5x10^(-3) eV.
 
 ### To Obtain the Initial Equilibrium for 298 K ###
 
-We will use salt ions of Na(+) and Cl(-) initially as the dryrun to give random noises. 
-The 6x6x6 water clusters use 64 Na(+) and 64 Cl(-) ions and a run time is t=1700, which is 
-enough for that amount of water. We can see randomized water clusters. 
-Afterwards, the salt ions are gradually removed, and the dryrun for water is continued for 5 periods
-of t=50,000.
-
-The dryrun is shown with color pictures in PDF, "Water_TIP5P_Simulation.pdf".
-The code including salt ions could be slower than the pure water code even if the salt ions are not present
-(due to NEC's compiler ?).
+To give initial random noises to molecules, we will use salt ions initially as the dryrun. The 6x6x6 water clusters use 64 Na(+) and 64 Cl(-) ions and a run time is t=1700. Then, the dryrun for water is continued at least for 5 periods of t=50,000, and the salt ions are completely removed for the real simulation run. The simulation run is shown in the next section in the PDF document with color pictures, "Molecular_Dynamics_Simulation_of_Water_and_Ice_by_TIP5P_Code.pdf".
 
 
 ### Figures of Simulation by TIP5P Code ###
