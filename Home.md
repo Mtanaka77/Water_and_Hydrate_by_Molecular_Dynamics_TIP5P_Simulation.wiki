@@ -4,7 +4,9 @@ Microwave heating of water and ice is studied by molecular dynamics simulations 
 
 Simulations of molecular dynamics of water and ice are shown at README.md and PDF documents on this repository. These are "Water_TIP5P_Simulation.pdf" for numerical coding and "Molecular_Dynamics_Simulation_of_Water_and_Ice_by_TIP5P_code.pdf" for physics simulations.
 
-The ice state of freezing by microwaves, which is our theory discovery in J.Chem.Phys. 2007 (Ref. 2), remains basically the same due to the structure of six-membered ice ! Methane hydrate simulations are to be executed by the TIP5P code, like with the SPC/E code (Ref. 3).
+The ice state of freezing by microwaves, which is our theory discovery in J.Chem.Phys. 2007 (Ref. 2), remains basically the same due to the structure of six-membered ice ! 
+
+Methane hydrate simulations are to be executed by the TIP5P code, like with the SPC/E code (Ref. 3). But, methane is known as environmentally hazardous material much more than carbon dioxide. The methane that is mined and burnt on earth should be back to the interior of the deep earth.
 
 ### Procedure of Water Molecules by 5-Points Method ###
 
