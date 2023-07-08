@@ -1,4 +1,4 @@
-## Microwave Heating of Water and Ice by TIP5P Code ##
+## Molecular Dynamics Simulation of Water and Ice by TIP5P Code ##
 
 Microwave heating of water and ice is studied by molecular dynamics simulations of the 5-point TIP5P code. This is the second generation code to the first one of 3-point SPC/E shake/rattle algorithm (JCP, 2007). There are five-water molecules to calculate positive two hydrogens H1, H2 and negative two hydrogens L1, L2 called dummy sites. The fifth oxygen site is to correlate with adjacent molecules with the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
 
