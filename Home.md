@@ -1,12 +1,12 @@
 ## Molecular Dynamics Simulation of Water and Ice by TIP5P Code ##
 
-Microwave heating of water and ice is studied by molecular dynamics simulations of the 5-point TIP5P code. This is the second generation code to the first one of 3-point SPC/E shake/rattle algorithm (JCP, 2007). There are five-water molecules to calculate positive two hydrogens H1, H2 and negative two hydrogens L1, L2 called dummy sites. The fifth oxygen site is to correlate with adjacent molecules with the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
+### Prolog of Water and Ice Dynamics Simulation ###
 
-Simulations of molecular dynamics of water and ice are shown at README.md and PDF documents on this repository. These are "Water_TIP5P_Simulation.pdf" for numerical coding and "Molecular_Dynamics_Simulation_of_Water_and_Ice_by_TIP5P_code.pdf" for physics simulations.
+Microwave heating of the water and ice states is studied by molecular dynamics simulations. We use the 5-point atoms of water molecules called the TIP5P-Ewald summation algorithm. This is the second generation to the first one of 3-point SPC/E shake/rattle algorithm (JCP, 2007). A four-water molecule is specified to calculate positive two hydrogens q_H= 0.241e and negative two hydrogens q_L= -0.241e with e the electron charge. The fifth oxygen atom called the dummy site q_O=0 is to correlate with adjacent molecules using the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
 
-The ice state of freezing by microwaves, which is our theory discovery in J.Chem.Phys. 2007 (Ref. 2), remains basically the same due to the structure of six-membered ice ! 
+Molecular dynamics simulations of water and ice are shown at README.md and PDF documents on this repository. These are "Water_TIP5P_Simulation.pdf" for numerical coding and "Molecular_Dynamics_Simulation_of_Water_and_Ice_by_TIP5P_code.pdf" for physics simulations. The freezing ice state by microwaves, which is our theory discovery in J.Chem.Phys. 2007 (Ref. 2), remains basically the same due to the structure of six-membered ice !
 
-Methane hydrate simulations are to be executed by the TIP5P code, like with the SPC/E code (Ref. 3). But, methane is known as environmentally hazardous material much more than carbon dioxide. The methane that is mined and burnt on earth should be back to the interior of the deep earth.
+Methane hydrate simulations are executed by the TIP5P algorithm, like with the SPC/E algorithm (Ref. 3). As natural resources, however, methane is environmentally known as 20-60 times more hazardous material than carbon dioxide. Methane that is once mined and made burnt in air should be confined back to the deep earth interior.
 
 ### Procedure of Water Molecules by 5-Points Method ###
 
