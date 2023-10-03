@@ -1,6 +1,6 @@
-## Molecular Dynamics Simulations of Water and Ice by TIP5P Code ##
+## Water and Hydrate by Molecular Dynamics TIP5P Code ##
 
-We are studying the microwave heating of water and ice in terms of molecular dynamics simulations. The 5-point molecules for water and ice are used known as the TIP5P-Ewald summation algorithm. A four-water molecule is specified to calculate positive two hydrogens q_H= 0.241e and negative two hydrogens q_L= -0.241e with e the electron charge. The fifth oxygen atom called the dummy site q_O=0 is to correlate with adjacent molecules using the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
+We are studying the microwave heating of water and ice or/and methane hydrate in terms of molecular dynamics simulations. The 5-point molecules for water and ice are used known as the TIP5P-Ewald summation algorithm. A four-water molecule is specified to calculate positive two hydrogens q_H= 0.241e and negative two hydrogens q_L= -0.241e with e the electron charge. The fifth oxygen atom called the dummy site q_O=0 is to correlate with adjacent molecules using the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
 
 This is the second generation code against the first one of 3-point SPC/E shake/rattle algorithm to study the microwave heating of water and ice (JCP, 2007, Ref. 2). The new results for the TIP5P code are shown in PDF files below.
 
