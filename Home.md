@@ -2,7 +2,8 @@
 
 We are studying the microwave heating of water and ice or/and methane hydrate in terms of molecular dynamics simulations. The 5-point molecules for water and ice are used known as the TIP5P-Ewald summation algorithm. A four-water molecule is specified to calculate positive two hydrogens q_H= 0.241e and negative two hydrogens q_L= -0.241e with e the electron charge. The fifth oxygen atom called the dummy site q_O=0 is to correlate with adjacent molecules using the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
 
-This is the second generation code against the first one of 3-point SPC/E shake/rattle algorithm to study the microwave heating of water and ice (JCP, 2007, Ref. 2). The new results for the TIP5P code are shown in PDF files below.
+This is the second generation code against the first one of 3-point SPC/E shake/rattle algorithm to study the microwave heating of water and ice (JCP, 2007, Ref. 2). The new results for the TIP5P-Ewald model are shown below and the PDF in the arXiv Library at https://arxiv.org/abs/2311.01128 (2023).
+
 
 The fortran code by MPI is given in the file @p3mtip5p07a.f03 with two additional files param_tip5D07a.h and TIP507_config.start0. Its description of the code is shown at README.md and also PDF documents of this repository. The latter documents are "Water_TIP5P_Simulation.pdf" for numerical coding, and for the physics simulation run by "Molecular_Dynamics_Simulation_of_Water_and_Ice_by_TIP5P_code.pdf". The freezing ice state by microwaves, which is our theory discovery in JCP 2007 mentioned above, remains basically the same due to the structure of six-membered ice !
 
