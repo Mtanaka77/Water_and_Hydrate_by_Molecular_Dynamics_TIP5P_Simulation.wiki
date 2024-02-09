@@ -92,7 +92,7 @@ Then, the salt ions are gradually removed by t=4700, and only water molecules ar
 
 Molecular dynamics simulation of water and ice are shown using the TIP5P code, and the current file is "Water_and_ice_by_TIP5P_code.pdf" in this repository.
 
-Figures in the color PDF file are water and ice states that include the energy of molecules, 3-dimensional scatter plots, pair distribtion functions of oxygen and hidrogen atoms, and cosine distribution functions in the x-direction.
+Figures in the color PDF file are water and ice states that include the energy of molecules, 3-dimensional scatter plots, pair distribution functions of oxygen and hydrogen atoms, and cosine distribution functions in the x-direction.
 
 Generally speaking, water is heated by microwaves where its heating efficiency is highest at 0 Celsius. Below 273 K, however, ice is frozen and not heated by the electric field.
 
@@ -108,5 +108,5 @@ Generally speaking, water is heated by microwaves where its heating efficiency i
 
 4. M. Matsumoto, T. Yagasaki, and H. Tanaka,"GenIce: Hydrogen-Disordered Ice Generator", J. Comput. Chem. 39, 61-64 (2017).
 
-5. M. Tanaka, Molecular dynamics simulation of methane hydrate by TIP5P-Ewald water model, https://arxiv.org/abs/2311.01128, Cornell University Library, USA (2023).
+5. M. Tanaka, Molecular dynamics simulation of methane hydrate by means of the TIP5P-Ewald model, https://arxiv.org/abs/2311.01182, Cornell University Library, USA (2023).
 
