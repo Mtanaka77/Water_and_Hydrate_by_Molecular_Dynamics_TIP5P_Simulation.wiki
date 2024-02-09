@@ -1,13 +1,17 @@
-## Water and Hydrate by Molecular Dynamics TIP5P Code ##
+## Water and Hydrate by Molecular Dynamics TIP5P Simulation ##
 
-We are studying the microwave heating of water and ice or/and methane hydrate in terms of molecular dynamics simulations. The 5-point molecules for water and ice are used known as the TIP5P-Ewald summation algorithm. A four-water molecule is specified to calculate positive two hydrogens q_H= 0.241e and negative two hydrogens q_L= -0.241e with e the electron charge. The fifth oxygen atom called the dummy site q_O=0 is to correlate with adjacent molecules using the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
+We are studying the microwave heating of water and ice by means of the molecular dynamics TIP5P model (with if_xyz2=.true.), and that of the methane hydrate by the same code (with if_xyz1=.true.).
 
-This is the second generation code against the first one of 3-point SPC/E shake/rattle algorithm to study the microwave heating of water and ice (JCP, 2007, Ref. 2). The new results for the TIP5P-Ewald model are shown below and the PDF in the arXiv Library at https://arxiv.org/abs/2311.01128 (2023) (Ref. 5).
+The five-point molecules for water are used known as the TIP5P-Ewald model. A four-water molecule is specified to calculate positive two hydrogens q_H= 0.241e and negative two hydrogens q_L= -0.241e with e the electron charge. The fifth oxygen atom called the dummy site q_O=0 is to correlate with adjacent molecules using the Lennard-Jones potential Psi(r)= eps_A/r^12 -eps_B /r^6 (Ref. 1).
 
+This is the second generation code against the first one of 3-point SPC/E shake/rattle algorithm to study the microwave heating of water and ice (JCP, 2007, Ref. 2). The new results by the 5-body rotation coordinate system and TIP5P-Ewald model are shown below and the PDF in the arXiv Library: https://arxiv.org/abs/2311.01182 (2023).
 
-The fortran code by MPI is given in the file @p3mtip5p07a.f03 with two additional files param_tip5D07a.h and TIP507_config.start0. Its description of the code is shown at README.md and also PDF documents of this repository. The latter documents are "Water_TIP5P_Simulation.pdf" for numerical coding, and for the physics simulation run by "Molecular_Dynamics_Simulation_of_Water_and_Ice_by_TIP5P_code.pdf". The freezing ice state by microwaves, which is our theory discovery in JCP 2007 mentioned above, remains basically the same due to the structure of six-membered ice !
+The fortran code with MPI is given in the file @p3mtip5p07a.f03 with additional files as
+param_tip5D07a.h, TIP507_config.start0, and initial coordinates 1cx666a.exyz and quaternions 1cx666a.q. Its description of the code is shown at README.md and also PDF documents of this repository. The latter documents are "Water_TIP5P_Simulation.pdf" for numerical coding, and for the physics simulation run by "Water_and_hydrate_molecules_by_TIP5P_code.pdf". The freezing ice state by microwaves, which is our theory discovery in JCP 2007 mentioned above, remains basically the same due to the structure of six-membered ice !
 
-Methane hydrate is simulated by switching if_xyz1=.true. of the TIP5P algorithm, like with the SPC/E algorithm (Ref. 3). It runs up to T= 1.7 x 10^-8 s with E_x = 3. x 10^7 V/cm, which suddenly is terminated due to collapse of methane hydrate. As natural resources, however, it is noted that methanes are environmentally as 20-60 times more hazardous materials than carbon dioxide. Methane hydrates that are mined and become burnt in air should be confined back to the deep earth interior.
+Methane hydrate is simulated by switching to if_xyz1=.true. of the TIP5P code, like with the SPC/E code (Ref. 3). We need the initial coordinate file mh3.exyz and quaternions mh3.q. It runs up to t= 1.7 x 10^(-8) s with E_x = 3. x 10^7 V/cm, which is terminated suddenly due to collapse of methane hydrate. Energies and scatter plots of molecules, the distribution of cosine's in the x-direction are shown in the PDF file "MDTip5pWater-7.pdf", the new version at https://arxiv.org/abs/2311.01182v7 (2024).
+
+As natural resources, however, the methanes are 60 times environmentally more hazardous materials than carbon dioxide. Methane hydrates that will be mined and then burnt in air should be confined again back to the deep interior of the earth.
 
 ### Procedure of Water Molecules by 5-Points Method ###
 
